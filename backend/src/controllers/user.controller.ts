@@ -373,8 +373,6 @@ export const refreshCSRFToken = asyncHandler(async (req: UserAuthInfoRequest, re
 export const getAllUsers = asyncHandler(async (req: UserAuthInfoRequest, res: Response, next: NextFunction) => {
     const users = await User.find();
 
-    let responseMessage = "";
-
     if (users === null || users.length === 0) {
         return next(new ApiError(404, "No users found."));
     }
