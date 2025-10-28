@@ -15,6 +15,7 @@ import About from "./pages/About";
 import VerifyEmail from "./pages/VerifyEmail";
 import VerificationSuccess from "./pages/EmailVerification";
 import MyAccount from "./pages/MyAccount";
+import Dashboard from "./pages/Dashboard";
 
 function App() {
 
@@ -61,6 +62,7 @@ function App() {
         <Route path="about" element={<About />} />
         <Route path="verify/token/:token" element={<VerificationSuccess />} />
         <Route path="my-account" element={<MyAccount />} />
+        <Route path="admin/dashboard" element={<Dashboard />} />
       </Route>
     )
   )
