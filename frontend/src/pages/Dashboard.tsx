@@ -1,12 +1,9 @@
-// src/pages/AdminDashboard.tsx
-
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence, type Variants } from 'framer-motion';
 import {
     FaUsers,
     FaChartLine,
     FaDollarSign,
-    FaCog,
     FaSignOutAlt,
     FaTachometerAlt // Dashboard Icon
 } from 'react-icons/fa';
@@ -241,7 +238,7 @@ const Dashboard: React.FC = () => {
                 {/* Header/Breadcrumbs */}
                 <header className="mb-8">
                     <h1 className="text-4xl font-extrabold text-gray-900 capitalize">
-                        {activeSection}
+                        {sidebarItems.find((item) => item.key === activeSection)?.title}
                     </h1>
                 </header>
 
